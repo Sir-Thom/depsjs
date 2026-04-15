@@ -1,0 +1,187 @@
+[
+  {
+    "pattern": "async_hooks.AsyncHook.return",
+    "deprecatedSince": "0.0.0",
+    "message": "This feature suppresses the deprecated usage of process.binding('async_wrap').Providers.\nSee: DEP0111"
+  },
+  {
+    "pattern": "buffer.Buffer.parent",
+    "deprecatedSince": "8.0.0",
+    "message": "The buf.parent property is a deprecated alias for buf.buffer."
+  },
+  {
+    "pattern": "cluster.setupMaster",
+    "deprecatedSince": "16.0.0",
+    "message": "Deprecated alias for .setupPrimary()."
+  },
+  {
+    "pattern": "cluster.isMaster",
+    "deprecatedSince": "16.0.0",
+    "message": "Deprecated alias for cluster.isPrimary."
+  },
+  {
+    "pattern": "crypto.Decipheriv.setAuthTag",
+    "deprecatedSince": "0.0.0",
+    "message": "When using an authenticated encryption mode (GCM, CCM, OCB, and\nchacha20-poly1305 are\ncurrently supported), the decipher.setAuthTag() method is used to pass in the\nreceived authentication tag. If no tag is provided, or if the cipher text\nhas been tampered with, decipher.final() will throw, indicatin"
+  },
+  {
+    "pattern": "crypto.ECDH.setPublicKey",
+    "deprecatedSince": "5.2.0",
+    "message": "Sets the EC Diffie-Hellman public key.\nIf encoding is provided publicKey is expected to\nbe a string; otherwise a Buffer, TypedArray, or DataView is expected.\nThere is not normally a reason to call this method because ECDH\nonly requires a private key and the other party's public key to compute the\nsh"
+  },
+  {
+    "pattern": "crypto.createDecipheriv",
+    "deprecatedSince": "0.0.0",
+    "message": "Creates and returns a Decipheriv object that uses the given algorithm, key\nand initialization vector (iv).\nThe options argument controls stream behavior and is optional except when a\ncipher in CCM or OCB mode (e.g. 'aes-128-ccm') is used. In that case, the\nauthTagLength option is required and specif"
+  },
+  {
+    "pattern": "crypto.setEngine",
+    "deprecatedSince": "0.0.0",
+    "message": "Load and set the engine for some or all OpenSSL functions (selected by flags).\nSupport for custom engines in OpenSSL is deprecated from OpenSSL 3.\nengine could be either an id or a path to the engine's shared library.\nThe optional flags argument uses ENGINE_METHOD_ALL by default. The flags\nis a bit "
+  },
+  {
+    "pattern": "crypto.fips",
+    "deprecatedSince": "10.0.0",
+    "message": "Property for checking and controlling whether a FIPS compliant crypto provider\nis currently in use. Setting to true requires a FIPS build of Node.js.\nThis property is deprecated. Please use crypto.setFips() and\ncrypto.getFips() instead."
+  },
+  {
+    "pattern": "fs.lchmod",
+    "deprecatedSince": "10.0.0",
+    "message": "Changes the permissions on a symbolic link.\nThis method is only implemented on macOS."
+  },
+  {
+    "pattern": "fs.exists",
+    "deprecatedSince": "1.0.0",
+    "message": "Test whether or not the element at the given path exists by checking with the file system.\nThen call the callback argument with either true or false:\nimport { exists } from 'node:fs';\n\nexists('/etc/passwd', (e) => {\n  console.log(e ? 'it exists' : 'no passwd!');\n});\n\nThe parameters for this callback"
+  },
+  {
+    "pattern": "fs.lchmod",
+    "deprecatedSince": "0.4.7",
+    "message": "Changes the permissions on a symbolic link. No arguments other than a possible\nexception are given to the completion callback.\nThis method is only implemented on macOS.\nSee the POSIX lchmod(2) documentation for more detail."
+  },
+  {
+    "pattern": "fs.truncate",
+    "deprecatedSince": "0.0.0",
+    "message": "Truncates the file. No arguments other than a possible exception are\ngiven to the completion callback. A file descriptor can also be passed as the\nfirst argument. In this case, fs.ftruncate() is called.\nimport { truncate } from 'node:fs';\n// Assuming that 'path/file.txt' is a regular file.\ntruncate("
+  },
+  {
+    "pattern": "fs.existsSync",
+    "deprecatedSince": "0.0.0",
+    "message": "Returns true if the path exists, false otherwise.\nFor detailed information, see the documentation of the asynchronous version of\nthis API: fs.exists().\nfs.exists() is deprecated, but fs.existsSync() is not. The callback\nparameter to fs.exists() accepts parameters that are inconsistent with other\nNod"
+  },
+  {
+    "pattern": "fs.lchmodSync",
+    "deprecatedSince": "0.4.7",
+    "message": "Changes the permissions on a symbolic link. Returns undefined.\nThis method is only implemented on macOS.\nSee the POSIX lchmod(2) documentation for more detail."
+  },
+  {
+    "pattern": "fs.truncateSync",
+    "deprecatedSince": "0.0.0",
+    "message": "Truncates the file. Returns undefined. A file descriptor can also be\npassed as the first argument. In this case, fs.ftruncateSync() is called.\nPassing a file descriptor is deprecated and may result in an error being thrown\nin the future."
+  },
+  {
+    "pattern": "http.ClientRequest.abort",
+    "deprecatedSince": "14.1.0",
+    "message": "v13.14.0"
+  },
+  {
+    "pattern": "http.ClientRequest.Type",
+    "deprecatedSince": "17.0.0",
+    "message": "v16.12.0"
+  },
+  {
+    "pattern": "http.ClientRequest.Type",
+    "deprecatedSince": "13.0.0",
+    "message": "See request.socket."
+  },
+  {
+    "pattern": "http.ClientRequest.Type",
+    "deprecatedSince": "13.4.0",
+    "message": "v12.16.0"
+  },
+  {
+    "pattern": "http.ServerResponse.Type",
+    "deprecatedSince": "13.0.0",
+    "message": "See response.socket."
+  },
+  {
+    "pattern": "http.ServerResponse.Type",
+    "deprecatedSince": "13.4.0",
+    "message": "v12.16.0"
+  },
+  {
+    "pattern": "http.IncomingMessage.Type",
+    "deprecatedSince": "17.0.0",
+    "message": "v16.12.0"
+  },
+  {
+    "pattern": "http.IncomingMessage.connection",
+    "deprecatedSince": "16.0.0",
+    "message": "Alias for message.socket."
+  },
+  {
+    "pattern": "http.OutgoingMessage.connection",
+    "deprecatedSince": "15.12.0",
+    "message": "v14.17.1"
+  },
+  {
+    "pattern": "http/2.Http2Stream.priority",
+    "deprecatedSince": "24.2.0",
+    "message": "v22.17.0"
+  },
+  {
+    "pattern": "http/2.http2.Http2ServerRequest.Type",
+    "deprecatedSince": "13.0.0",
+    "message": "See request.socket."
+  },
+  {
+    "pattern": "http/2.http2.Http2ServerResponse.Type",
+    "deprecatedSince": "13.0.0",
+    "message": "See response.socket."
+  },
+  {
+    "pattern": "http/2.http2.Http2ServerResponse.Type",
+    "deprecatedSince": "13.4.0",
+    "message": "v12.16.0"
+  },
+  {
+    "pattern": "https.request",
+    "deprecatedSince": "0.0.0",
+    "message": "Makes a request to a secure web server.\nThe following additional options from tls.connect() are also accepted:\nca, cert, ciphers, clientCertEngine (deprecated), crl, dhparam, ecdhCurve,\nhonorCipherOrder, key, passphrase, pfx, rejectUnauthorized,\nsecureOptions, secureProtocol, servername, sessionIdCo"
+  },
+  {
+    "pattern": "module.Type",
+    "deprecatedSince": "14.6.0",
+    "message": "v12.19.0"
+  },
+  {
+    "pattern": "net.Socket.Type",
+    "deprecatedSince": "14.6.0",
+    "message": "This property shows the number of characters buffered for writing. The buffer\nmay contain strings whose length after encoding is not yet known. So this number\nis only an approximation of the number of bytes in the buffer.\nnet.Socket has the property that socket.write() always works. This is to\nhelp "
+  },
+  {
+    "pattern": "repl.Type",
+    "deprecatedSince": "24.0.0",
+    "message": "v22.16.0"
+  },
+  {
+    "pattern": "url.format",
+    "deprecatedSince": "0.0.0",
+    "message": "url.format(urlString) is shorthand for url.format(url.parse(urlString)).\nBecause it invokes the deprecated url.parse(), passing a string argument\nto url.format() is itself deprecated.\nCanonicalizing a URL string can be performed using the WHATWG URL API, by\nconstructing a new URL object and calling "
+  },
+  {
+    "pattern": "util.deprecate",
+    "deprecatedSince": "0.0.0",
+    "message": "The util.deprecate() method wraps fn (which may be a function or class) in\nsuch a way that it is marked as deprecated.\nimport { deprecate } from 'node:util';\n\nexport const obsoleteFunction = deprecate(() => {\n  // Do something here.\n}, 'obsoleteFunction() is deprecated. Use newShinyFunction() instea"
+  },
+  {
+    "pattern": "util._extend",
+    "deprecatedSince": "6.0.0",
+    "message": "The util._extend() method was never intended to be used outside of internal\nNode.js modules. The community found and used it anyway.\nIt is deprecated and should not be used in new code. JavaScript comes with very\nsimilar built-in functionality through Object.assign().\nAn automated migration is avail"
+  },
+  {
+    "pattern": "util.isArray",
+    "deprecatedSince": "4.0.0",
+    "message": "Alias for Array.isArray().\nReturns true if the given object is an Array. Otherwise, returns false.\nconst util = require('node:util');\n\nutil.isArray([]);\n// Returns: true\nutil.isArray(new Array());\n// Returns: true\nutil.isArray({});\n// Returns: false\n\nAn automated migration is available (source):\nnpx"
+  }
+]
